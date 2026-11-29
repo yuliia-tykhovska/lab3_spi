@@ -1,0 +1,14 @@
+@'
+work/
+.verification/
+.report-work/
+output/
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+*.wlf
+*.qws
+*.cr.mti
+'@ | Set-Content -Encoding utf8 .gitignore
+
+"Lab 3. Variant 24. SPI Master in Verilog." | Set-Content -Encoding utf8 README.md
